@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decode — AI Powered Lexical Intelligence Engine</title>
+    <meta name="description"
+        content="Decode meanings, pronunciations, etymologies, examples, and synonyms in a futuristic lexical experience.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= MAIN WEBSITE ================= -->
+    <div id="mainContent">
+
+        <canvas id="spaceCanvas"></canvas>
+
+        <div class="bg-gradient"></div>
+        <div class="bg-stars"></div>
+        <div class="mouse-glow" id="mouseGlow"></div>
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">⬢</span>
+                <span class="logo-text">DECODE</span>
+            </div>
+            <div class="nav-links">
+                <a href="#heroSection" class="active">Home</a>
+                <a href="#searchContainer">Dictionary</a>
+                <a href="#quickWords">Popular</a>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero" id="heroSection">
+            <div class="hero-left">
+                <span class="tag">⚡ AI Lexical Intelligence</span>
+                <h1>
+                    Understand Every Word
+                    <span>With Intelligence.</span>
+                </h1>
+                <p>
+                    Decode definitions, phonetic pronunciations, contextual examples,
+                    and semantic meshes in one futuristic experience.
+                </p>
+                <div class="search-container" id="searchContainer">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="wordInput" placeholder="Decode any word (e.g. quantum, epiphany)..."
+                            autocomplete="off" spellcheck="false">
+                        <button id="searchBtn">Decode</button>
+                    </div>
+                </div>
+
+                <div class="quick-tags" id="quickWords">
+                    <span class="quick-label">QUICK DECODE:</span>
+                    <button class="chip" data-word="cybernetics">cybernetics</button>
+                    <button class="chip" data-word="serendipity">serendipity</button>
+                    <button class="chip" data-word="astronomy">astronomy</button>
+                    <button class="chip" data-word="luminescence">luminescence</button>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="cosmic-nexus-wrap">
+                    <div class="nexus-halo"></div>
+                    <div class="nexus-glow"></div>
+                    <div class="nexus-core">
+                        <div class="core-inner"></div>
+                        <div class="core-flare"></div>
+                        <div class="star-cross">
+                            <span class="spike spike-h"></span>
+                            <span class="spike spike-v"></span>
+                            <span class="spike spike-d1"></span>
+                            <span class="spike spike-d2"></span>
+                        </div>
+                    </div>
+                    <div class="nexus-ring ring-1"></div>
+                    <div class="nexus-ring ring-2"></div>
+                    <div class="nexus-particles"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULT SECTION -->
+        <section id="result" class="glass-card" style="display:none;">
+            <div class="result-content">
+
+                <!-- Header: Word, phonetic, source badge, audio -->
+                <div class="word-header">
+                    <div class="word-title-group">
+                        <h2 id="word"></h2>
+                        <span id="phoneticText" class="phonetic-badge"></span>
+                        <span id="sourceBadge" class="source-badge" style="display:none;"></span>
+                    </div>
+                    <div class="audio-wrap" id="audioWrap">
+                        <button id="playAudio" title="Pronounce with young female voice" aria-label="Pronounce word with young female voice">
+                            <span class="audio-waves" id="audioWaves" aria-hidden="true">
+                                <span class="bar"></span>
+                                <span class="bar"></span>
+                                <span class="bar"></span>
+                            </span>
+                            <span class="audio-icon">🔊</span>
+                            <span id="audioLabel">Pronounce</span>
+                        </button>
+                        <audio id="audioPlayer"></audio>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- Dynamic Meanings Container -->
+                <div id="meaningsContainer" class="meanings-list">
+                    <!-- Populated dynamically via script.js -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>DECODE · 2D Cinematic Lexical Engine · Powered by Multi-Tier Lexical Architecture</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
